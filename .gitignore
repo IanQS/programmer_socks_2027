@@ -1,2 +1,4 @@
 .stack-work/
 *.cabal
+data_inputs/
+dist-newstyle/
